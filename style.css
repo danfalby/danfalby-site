@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#222;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.6}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.site-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;padding:1.25rem 2rem;border-bottom:1px solid #eee}
+.logo img{width:190px;height:auto}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem}
+nav a{text-decoration:none;font-size:.95rem;letter-spacing:.04em;padding-bottom:2px;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:#222}
+.ig img{width:28px;height:28px}
+main{padding:2.5rem 1.25rem 4rem}
+.hero{display:block;max-width:700px;margin:0 auto}
+.gallery{max-width:760px;margin:0 auto;display:grid;gap:3rem}
+figure{margin:0}
+figure img{margin:0 auto}
+figcaption{margin-top:.75rem;font-size:.9rem;color:#555;text-align:center}
+.press-title{font-size:1.1rem;font-weight:400;text-align:center;margin:0}
+.bio{max-width:760px;margin:0 auto}
+.bio-photo{margin:0 auto 2rem}
+.bio blockquote{margin:0 0 2rem;font-style:italic}
+.portrait{margin:2rem auto 0;max-width:295px}
+.cv{max-width:760px;margin:0 auto}
+.cv h1{font-weight:400;font-size:1.8rem;margin-top:0}
+.cv h2{font-size:1.05rem;letter-spacing:.04em;margin:2rem 0 .5rem}
+.cv ul{margin:0;padding-left:1.1rem}
+.cv li{margin-bottom:.5rem}
+.contact{max-width:520px;margin:0 auto;display:grid;gap:1.25rem}
+.contact label{display:grid;gap:.35rem;font-size:.9rem}
+.contact input,.contact textarea{font:inherit;padding:.6rem;border:1px solid #bbb;border-radius:0;width:100%}
+.contact button{font:inherit;padding:.7rem 1.5rem;background:#222;color:#fff;border:0;cursor:pointer;justify-self:start}
+.contact button:hover{background:#000}
+footer{text-align:center;font-size:.85rem;color:#777;padding:2rem 1rem}
+@media (max-width:640px){.site-header{padding:1rem}nav ul{gap:.4rem 1.1rem}}
+.press-pdf{max-width:900px;margin:4rem auto 0}
+.press-pdf h2{font-size:1.1rem;font-weight:400;text-align:center;margin:0 0 .5rem}
+.press-pdf .pdf-link{text-align:center;font-size:.9rem;margin:0 0 1rem}
+.press-pdf iframe{width:100%;height:80vh;min-height:500px;border:1px solid #ddd}
+.contact-wrap{max-width:520px;margin:0 auto}
+.form-message{margin-bottom:1.25rem;font-size:.95rem}
+.form-message:empty{display:none}
+.form-message.success{padding:.75rem 1rem;border:1px solid #9bc59b;background:#f1f8f1}
+.form-message.error{padding:.75rem 1rem;border:1px solid #d9a0a0;background:#fbf1f1}
+.field-error{color:#a33;font-size:.85rem}
+.field-error:empty{display:none}
+.contact button:disabled{opacity:.6;cursor:wait}

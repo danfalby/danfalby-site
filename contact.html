@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Dan Falby</title>
+  <meta name="description" content="Dan Falby Artist Contact">
+  <meta property="og:title" content="Contact | Dan Falby">
+  <meta property="og:description" content="Dan Falby Artist Contact">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><img src="images/380-4e3d09_1cfcaba3c7cb46878ffa95bf7babaae6-mv2.jpg" alt="Dan Falby" width="190" height="40"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="sculpture.html">Sculpture</a></li>
+        <li><a href="wall-works.html">Wall Works</a></li>
+        <li><a href="installation.html">Installation</a></li>
+        <li><a href="press.html">Press</a></li>
+        <li><a href="bio.html">Bio</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="ig" href="https://www.instagram.com/danfalby/" aria-label="Instagram"><img src="images/instagram.png" alt="" width="28" height="28"></a>
+  </header>
+  <main>
+        <div class="contact-wrap">
+      <div class="form-message success" data-fs-success></div>
+      <div class="form-message error" data-fs-error></div>
+
+      <form class="contact" id="contact-form" action="https://formspree.io/f/xbgoeeng" method="POST">
+        <label>Name
+          <input type="text" name="name" required data-fs-field>
+          <span class="field-error" data-fs-error="name"></span>
+        </label>
+        <label>Email
+          <input type="email" name="email" required data-fs-field>
+          <span class="field-error" data-fs-error="email"></span>
+        </label>
+        <label>Subject
+          <input type="text" name="subject" data-fs-field>
+          <span class="field-error" data-fs-error="subject"></span>
+        </label>
+        <label>Message
+          <textarea name="message" rows="7" required data-fs-field></textarea>
+          <span class="field-error" data-fs-error="message"></span>
+        </label>
+        <button type="submit" data-fs-submit-btn>Submit</button>
+      </form>
+    </div>
+
+    <script>
+      window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+      formspree('initForm', { formElement: '#contact-form', formId: 'xbgoeeng' });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>  </main>
+  <footer>&copy; 2026 Dan Falby</footer>
+</body>
+</html>
